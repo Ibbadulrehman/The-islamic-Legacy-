@@ -1,0 +1,690 @@
+{
+  "categories": [
+    {
+      "id": "cat-prayer",
+      "name": "Prayer & Worship",
+      "slug": "prayer-worship",
+      "description": "Luxurious velvet prayer mats, compass qibla finders, and sacred devotion essentials.",
+      "image": "https://images.unsplash.com/photo-1591604466107-ec97de577aff?auto=format&fit=crop&w=800&q=80",
+      "order": 1,
+      "active": true
+    },
+    {
+      "id": "cat-tasbeeh",
+      "name": "Tasbeeh",
+      "slug": "tasbeeh",
+      "description": "Handcrafted misbaha made with natural gemstones, fragrant olive wood, and gold-finish tassels.",
+      "image": "https://images.unsplash.com/photo-1584551246679-0daf3d275d0f?auto=format&fit=crop&w=800&q=80",
+      "order": 2,
+      "active": true
+    },
+    {
+      "id": "cat-salah-trackers",
+      "name": "Salah Trackers",
+      "slug": "salah-trackers",
+      "description": "Inspiring acrylic and wooden planners designed to nurture steadfast prayer habits.",
+      "image": "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=800&q=80",
+      "order": 3,
+      "active": true
+    },
+    {
+      "id": "cat-decor",
+      "name": "Islamic Decor",
+      "slug": "islamic-decor",
+      "description": "Intricate calligraphy wall art, brass lanterns, and subtle sacred geometric table accents.",
+      "image": "https://images.unsplash.com/photo-1584286595398-a59f21d313f5?auto=format&fit=crop&w=800&q=80",
+      "order": 4,
+      "active": true
+    },
+    {
+      "id": "cat-banners",
+      "name": "Banners & Buntings",
+      "slug": "banners-buntings",
+      "description": "Premium linen and velvet pennants embroidered with sacred phrases and festive blessings.",
+      "image": "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80",
+      "order": 5,
+      "active": true
+    },
+    {
+      "id": "cat-eid",
+      "name": "Eid Essentials",
+      "slug": "eid-essentials",
+      "description": "Festive table runners, curated Eidi gift envelopes, and golden celebratory centerpieces.",
+      "image": "https://images.unsplash.com/photo-1564769625905-50e93615e769?auto=format&fit=crop&w=800&q=80",
+      "order": 6,
+      "active": true
+    },
+    {
+      "id": "cat-hajj-umrah",
+      "name": "Hajj & Umrah Essentials",
+      "slug": "hajj-umrah-essentials",
+      "description": "Pure cotton ihram sets, travel misbaha, fragrance-free items, and tawaf waist bags.",
+      "image": "https://images.unsplash.com/photo-1565552645632-d725f8bfc19a?auto=format&fit=crop&w=800&q=80",
+      "order": 7,
+      "active": true
+    },
+    {
+      "id": "cat-aqiqah",
+      "name": "Aqiqah Gifts",
+      "slug": "aqiqah-gifts",
+      "description": "Cherished keepsake boxes, embroidered baby swaddles, and engraved dua discs.",
+      "image": "https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?auto=format&fit=crop&w=800&q=80",
+      "order": 8,
+      "active": true
+    },
+    {
+      "id": "cat-niqab",
+      "name": "Niqab",
+      "slug": "niqab",
+      "description": "Ultra-breathable chiffon and Japanese crepe niqabs crafted for modest elegance and ease.",
+      "image": "https://images.unsplash.com/photo-1584441405886-bc91be61e56a?auto=format&fit=crop&w=800&q=80",
+      "order": 9,
+      "active": true
+    },
+    {
+      "id": "cat-hajji-soap",
+      "name": "Hajji Soap",
+      "slug": "hajji-soap",
+      "description": "Halal, fragrance-free cold-pressed olive oil & black seed soaps for sacred travel and daily purity.",
+      "image": "https://images.unsplash.com/photo-1607006314188-756ef4c17fae?auto=format&fit=crop&w=800&q=80",
+      "order": 10,
+      "active": true
+    },
+    {
+      "id": "cat-car-hangers",
+      "name": "Islamic Car Hangers",
+      "slug": "islamic-car-hangers",
+      "description": "Laser-cut wooden and brushed gold Ayat-ul-Kursi and Safar Dua travel ornaments.",
+      "image": "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=800&q=80",
+      "order": 11,
+      "active": true
+    },
+    {
+      "id": "cat-gifts-occasions",
+      "name": "Islamic Gifts & Occasions",
+      "slug": "islamic-gifts-occasions",
+      "description": "Bespoke gift hampers with artisanal honey, luxury prayer sets, and engraved remembrance tokens.",
+      "image": "https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=800&q=80",
+      "order": 12,
+      "active": true
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-001",
+      "name": "The Sultan Royal Velvet Janamaz",
+      "slug": "the-sultan-royal-velvet-janamaz",
+      "description": "An exquisitely padded, high-density velvet prayer rug featuring intricate Ottoman arch motifs in deep emerald with hand-braided antique gold tassels. Crafted with memory-foam cushioning for joints during extended sujood.",
+      "price": 4950,
+      "salePrice": 4250,
+      "images": [
+        "https://images.unsplash.com/photo-1591604466107-ec97de577aff?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=800&q=80"
+      ],
+      "categoryId": "cat-prayer",
+      "sku": "TIL-JAN-01",
+      "stock": 9,
+      "featured": true,
+      "bestseller": true,
+      "newArrival": false,
+      "status": "published",
+      "searchKeywords": [],
+      "specifications": {},
+      "createdAt": "2026-11-16T16:30:31.683Z",
+      "updatedAt": "2026-11-16T16:30:31.685Z",
+      "categoryName": "Prayer & Worship"
+    },
+    {
+      "id": "prod-002",
+      "name": "Handcrafted 99-Bead Lapis Lazuli & Gold Misbaha",
+      "slug": "handcrafted-99-bead-lapis-lazuli-gold-misbaha",
+      "description": "Authentic deep-blue natural Lapis Lazuli stone beads paired with 24k gold-dipped metal dividers and an intricately woven metallic tassel. Balanced weight and cool touch for mindful dhikr.",
+      "price": 3600,
+      "salePrice": null,
+      "images": [
+        "https://images.unsplash.com/photo-1584551246679-0daf3d275d0f?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=800&q=80"
+      ],
+      "categoryId": "cat-tasbeeh",
+      "categoryName": "Tasbeeh",
+      "sku": "TIL-TAS-02",
+      "stock": 18,
+      "featured": true,
+      "bestseller": true,
+      "newArrival": true,
+      "status": "published",
+      "searchKeywords": [
+        "tasbeeh",
+        "misbaha",
+        "beads",
+        "lapis lazuli",
+        "dhikr"
+      ],
+      "specifications": {
+        "Bead Count": "99 beads + 2 marker discs + 1 Imam bead",
+        "Bead Size": "8 mm diameter",
+        "Cord": "Reinforced durable silk-braided core",
+        "Presentation": "Hardcover embossed gift box included"
+      },
+      "createdAt": "2026-02-01T10:00:00Z",
+      "updatedAt": "2026-03-21T12:00:00Z"
+    },
+    {
+      "id": "prod-003",
+      "name": "Brushed Gold Ayat-ul-Kursi Car Hanger",
+      "slug": "brushed-gold-ayat-ul-kursi-car-hanger",
+      "description": "A double-sided laser-engraved medallion featuring the Throne Verse on one side and the Travel Dua (Dua al-Safar) on the reverse. Fitted with a soft emerald velvet hanging cord.",
+      "price": 1850,
+      "salePrice": 1550,
+      "images": [
+        "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=800&q=80"
+      ],
+      "categoryId": "cat-car-hangers",
+      "categoryName": "Islamic Car Hangers",
+      "sku": "TIL-CAR-03",
+      "stock": 45,
+      "featured": false,
+      "bestseller": true,
+      "newArrival": false,
+      "status": "published",
+      "searchKeywords": [
+        "car hanger",
+        "ayat ul kursi",
+        "travel dua",
+        "gold"
+      ],
+      "specifications": {
+        "Material": "High-grade stainless steel with antique gold electroplating",
+        "Diameter": "6.5 cm",
+        "Cord Length": "Adjustable 22 cm silk velvet cord"
+      },
+      "createdAt": "2026-01-20T10:00:00Z",
+      "updatedAt": "2026-03-10T12:00:00Z"
+    },
+    {
+      "id": "prod-004",
+      "name": "Artisanal Fragrance-Free Hajji Cold-Pressed Olive Soap",
+      "slug": "artisanal-fragrance-free-hajji-cold-pressed-olive-soap",
+      "description": "100% halal, unfragranced soap formulated specifically for Ihram compliance during Hajj and Umrah. Made using pure cold-pressed extra virgin Palestinian olive oil, nourishing shea butter, and nigella sativa (black seed) extract.",
+      "price": 850,
+      "salePrice": null,
+      "images": [
+        "https://images.unsplash.com/photo-1607006314188-756ef4c17fae?auto=format&fit=crop&w=800&q=80"
+      ],
+      "categoryId": "cat-hajji-soap",
+      "categoryName": "Hajji Soap",
+      "sku": "TIL-SOAP-04",
+      "stock": 75,
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true,
+      "status": "published",
+      "searchKeywords": [
+        "soap",
+        "hajj",
+        "umrah",
+        "ihram",
+        "unscented",
+        "olive oil"
+      ],
+      "specifications": {
+        "Net Weight": "130 g bar",
+        "Ingredients": "Cold-Pressed Olive Oil, Coconut Oil, Shea Butter, Black Seed",
+        "Fragrance": "100% Free of artificial fragrances, alcohol, or parabens"
+      },
+      "createdAt": "2026-02-10T10:00:00Z",
+      "updatedAt": "2026-03-15T12:00:00Z"
+    },
+    {
+      "id": "prod-005",
+      "name": "Breathable Japanese Crepe Double-Layer Niqab",
+      "slug": "breathable-japanese-crepe-double-layer-niqab",
+      "description": "Crafted from premium featherlight Japanese crepe with an ultra-soft inner lining that ensures complete breathability and cooling comfort throughout the warmest days. Features concealed nose string and discreet ties.",
+      "price": 2400,
+      "salePrice": 1950,
+      "images": [
+        "https://images.unsplash.com/photo-1584441405886-bc91be61e56a?auto=format&fit=crop&w=800&q=80"
+      ],
+      "categoryId": "cat-niqab",
+      "categoryName": "Niqab",
+      "sku": "TIL-NIQ-05",
+      "stock": 32,
+      "featured": true,
+      "bestseller": false,
+      "newArrival": true,
+      "status": "published",
+      "searchKeywords": [
+        "niqab",
+        "veil",
+        "crepe",
+        "modest",
+        "hijab"
+      ],
+      "specifications": {
+        "Fabric": "Premium Japanese Crepe Georgette",
+        "Cut": "Long double-layer tie-back with no eye-strain opening",
+        "Color": "Jet Black"
+      },
+      "createdAt": "2026-02-12T10:00:00Z",
+      "updatedAt": "2026-03-22T12:00:00Z"
+    },
+    {
+      "id": "prod-006",
+      "name": "Geometric Brass & Glass Lantern with Warm LED",
+      "slug": "geometric-brass-glass-lantern-warm-led",
+      "description": "Traditional 12-sided hexagonal brass lantern handcrafted with Moroccan floral filigree and amber-tinted frosted glass panes. Creates mesmerizing geometric shadows when lit.",
+      "price": 5800,
+      "salePrice": 5200,
+      "images": [
+        "https://images.unsplash.com/photo-1584286595398-a59f21d313f5?auto=format&fit=crop&w=800&q=80"
+      ],
+      "categoryId": "cat-decor",
+      "categoryName": "Islamic Decor",
+      "sku": "TIL-DEC-06",
+      "stock": 12,
+      "featured": true,
+      "bestseller": true,
+      "newArrival": false,
+      "status": "published",
+      "searchKeywords": [
+        "lantern",
+        "fanoos",
+        "brass",
+        "decor",
+        "ramadan",
+        "eid"
+      ],
+      "specifications": {
+        "Height": "38 cm",
+        "Material": "Solid hammered brass & tempered amber glass",
+        "Lighting": "Fitted with safe, flameless warm LED fixture"
+      },
+      "createdAt": "2026-01-10T10:00:00Z",
+      "updatedAt": "2026-03-12T12:00:00Z"
+    },
+    {
+      "id": "prod-007",
+      "name": "Modern Acrylic Weekly Salah & Dhikr Habit Board",
+      "slug": "modern-acrylic-weekly-salah-dhikr-habit-board",
+      "description": "An elegant dry-erase floating acrylic tracker framed in minimalist brushed champagne gold. Designed for families and individuals to track 5 daily prayers, Sunnahs, and morning/evening Adhkar.",
+      "price": 3200,
+      "salePrice": 2800,
+      "images": [
+        "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=800&q=80"
+      ],
+      "categoryId": "cat-salah-trackers",
+      "categoryName": "Salah Trackers",
+      "sku": "TIL-TRK-07",
+      "stock": 28,
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true,
+      "status": "published",
+      "searchKeywords": [
+        "salah tracker",
+        "habit board",
+        "planner",
+        "acrylic",
+        "prayer"
+      ],
+      "specifications": {
+        "Size": "A3 (30 x 42 cm)",
+        "Includes": "Wall mounting standoffs, 2 magnetic dry-erase gold markers"
+      },
+      "createdAt": "2026-02-18T10:00:00Z",
+      "updatedAt": "2026-03-23T12:00:00Z"
+    },
+    {
+      "id": "prod-008",
+      "name": "Raw Silk Embroidered Eid Mubarak Banner Pennant",
+      "slug": "raw-silk-embroidered-eid-mubarak-banner-pennant",
+      "description": "A luxurious forest green raw silk banner adorned with ornate metallic gold Thuluth calligraphy proclaiming Eid Mubarak, finished with wooden dowel and gold braided cord.",
+      "price": 2150,
+      "salePrice": null,
+      "images": [
+        "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80"
+      ],
+      "categoryId": "cat-banners",
+      "categoryName": "Banners & Buntings",
+      "sku": "TIL-BAN-08",
+      "stock": 40,
+      "featured": false,
+      "bestseller": true,
+      "newArrival": true,
+      "status": "published",
+      "searchKeywords": [
+        "eid banner",
+        "pennant",
+        "bunting",
+        "decor",
+        "silk"
+      ],
+      "specifications": {
+        "Size": "35 cm x 50 cm pennant",
+        "Fabric": "Heavyweight dupion raw silk in rich forest green"
+      },
+      "createdAt": "2026-02-25T10:00:00Z",
+      "updatedAt": "2026-03-24T12:00:00Z"
+    },
+    {
+      "id": "prod-009",
+      "name": "Pure Cotton Ihram Set with Anti-Chafe Finish",
+      "slug": "pure-cotton-ihram-set-anti-chafe-finish",
+      "description": "Two-piece seamless ihram woven from 100% combed Pakistani long-staple cotton. Highly absorbent, hypoallergenic, and certified free of perfumes or dyes for Hajj & Umrah pilgrimage.",
+      "price": 3950,
+      "salePrice": 3500,
+      "images": [
+        "https://images.unsplash.com/photo-1565552645632-d725f8bfc19a?auto=format&fit=crop&w=800&q=80"
+      ],
+      "categoryId": "cat-hajj-umrah",
+      "categoryName": "Hajj & Umrah Essentials",
+      "sku": "TIL-IHR-09",
+      "stock": 50,
+      "featured": true,
+      "bestseller": true,
+      "newArrival": false,
+      "status": "published",
+      "searchKeywords": [
+        "ihram",
+        "hajj",
+        "umrah",
+        "cotton",
+        "toweling"
+      ],
+      "specifications": {
+        "Weight": "1400 GSM total pair weight",
+        "Fabric": "100% Pure Natural Long-Staple Cotton",
+        "Includes": "Heavy-duty security waist belt & travel pouch"
+      },
+      "createdAt": "2026-01-05T10:00:00Z",
+      "updatedAt": "2026-03-18T12:00:00Z"
+    },
+    {
+      "id": "prod-010",
+      "name": "Artisan Sidr Honey & Dates Luxury Gift Chest",
+      "slug": "artisan-sidr-honey-dates-luxury-gift-chest",
+      "description": "A majestic gift trunk handcrafted from dark walnut wood with brass floral inlays, containing raw organic Sidr honey from Potohar, jumbo Ajwa dates from Madinah, and a gilded honey drizzler.",
+      "price": 8900,
+      "salePrice": 7900,
+      "images": [
+        "https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=800&q=80"
+      ],
+      "categoryId": "cat-gifts-occasions",
+      "categoryName": "Islamic Gifts & Occasions",
+      "sku": "TIL-GFT-10",
+      "stock": 15,
+      "featured": true,
+      "bestseller": true,
+      "newArrival": false,
+      "status": "published",
+      "searchKeywords": [
+        "gift",
+        "honey",
+        "dates",
+        "ajwa",
+        "luxury",
+        "hamper"
+      ],
+      "specifications": {
+        "Chest Material": "Solid Walnut Wood with Hand-Chiseled Brass Inlay",
+        "Contents": "500g Pure Wild Sidr Honey, 400g VIP Premium Ajwa Al-Madinah"
+      },
+      "createdAt": "2026-01-18T10:00:00Z",
+      "updatedAt": "2026-03-20T12:00:00Z"
+    },
+    {
+      "id": "prod-011",
+      "name": "Engraved Olive Wood Aqiqah Blessing Keepsake Box",
+      "slug": "engraved-olive-wood-aqiqah-blessing-keepsake-box",
+      "description": "Hand-carved from sacred Palestinian olive wood, customized with laser-engraved prophetic dua for the newborn (Barakallahu laka fil-mawhub). Lined with forest green velvet.",
+      "price": 3400,
+      "salePrice": null,
+      "images": [
+        "https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?auto=format&fit=crop&w=800&q=80"
+      ],
+      "categoryId": "cat-aqiqah",
+      "categoryName": "Aqiqah Gifts",
+      "sku": "TIL-AQI-11",
+      "stock": 20,
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true,
+      "status": "published",
+      "searchKeywords": [
+        "aqiqah",
+        "baby gift",
+        "keepsake",
+        "olive wood",
+        "dua"
+      ],
+      "specifications": {
+        "Wood": "Seasoned Olive Wood from Bethlehem",
+        "Size": "18 x 12 x 8 cm",
+        "Lining": "Emerald green velvet"
+      },
+      "createdAt": "2026-02-28T10:00:00Z",
+      "updatedAt": "2026-03-25T12:00:00Z"
+    },
+    {
+      "id": "prod-012",
+      "name": "umrah mubark banner",
+      "slug": "embossed-gold-foil-eidi-envelopes-pack-of-10",
+      "description": "Heavyweight matte cardstock envelopes pressed with metallic gold foil Islamic arabesque flourishes and graceful \"Eid Mubarak\" script.",
+      "price": 950,
+      "salePrice": 850,
+      "images": [
+        "https://images.unsplash.com/photo-1564769625905-50e93615e769?auto=format&fit=crop&w=800&q=80"
+      ],
+      "categoryId": "cat-eid",
+      "sku": "TIL-EID-12",
+      "stock": 120,
+      "featured": false,
+      "bestseller": true,
+      "newArrival": true,
+      "status": "published",
+      "searchKeywords": [],
+      "specifications": {},
+      "createdAt": "2026-10-18T15:17:03.601Z",
+      "updatedAt": "2026-10-18T15:17:03.601Z",
+      "categoryName": "Eid Essentials"
+    }
+  ],
+  "coupons": [
+    {
+      "id": "coup-001",
+      "code": "HELLO",
+      "discountPercent": 5,
+      "minOrderAmount": 0,
+      "expiryDate": "2027-12-31T00:00:00.000Z",
+      "usageLimit": 10000,
+      "usedCount": 0,
+      "isActive": true,
+      "allowStacking": false,
+      "createdAt": "2026-11-16T16:06:55.245Z"
+    },
+    {
+      "id": "coup-002",
+      "code": "LEGACY6",
+      "discountPercent": 6,
+      "minOrderAmount": 0,
+      "expiryDate": "2027-12-31T23:59:59Z",
+      "usageLimit": 5000,
+      "usedCount": 68,
+      "isActive": true,
+      "allowStacking": false,
+      "createdAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "coup-003",
+      "code": "BARAKAH10",
+      "discountPercent": 10,
+      "minOrderAmount": 5000,
+      "expiryDate": "2027-12-31T23:59:59Z",
+      "usageLimit": 500,
+      "usedCount": 29,
+      "isActive": true,
+      "allowStacking": false,
+      "createdAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "coup-legacy5",
+      "code": "LEGACY5",
+      "discountPercent": 5,
+      "minOrderAmount": 0,
+      "expiryDate": "2027-12-31T23:59:59Z",
+      "usageLimit": 10000,
+      "usedCount": 5,
+      "isActive": true,
+      "allowStacking": false,
+      "createdAt": "2026-11-25T14:34:28.753Z"
+    },
+    {
+      "id": "coup-1795618681072-980",
+      "code": "LEGACY5-ZYDD",
+      "discountPercent": 5,
+      "minOrderAmount": 0,
+      "expiryDate": "2026-12-25T14:58:01.072Z",
+      "usageLimit": 1,
+      "usedCount": 0,
+      "isActive": true,
+      "allowStacking": false,
+      "createdAt": "2026-11-25T14:58:01.072Z"
+    },
+    {
+      "id": "coup-1795618681617-578",
+      "code": "LEGACY5-T8UF",
+      "discountPercent": 5,
+      "minOrderAmount": 0,
+      "expiryDate": "2026-12-25T14:58:01.617Z",
+      "usageLimit": 1,
+      "usedCount": 0,
+      "isActive": true,
+      "allowStacking": false,
+      "createdAt": "2026-11-25T14:58:01.617Z"
+    },
+    {
+      "id": "coup-1795618681643-836",
+      "code": "LEGACY5-WZCB",
+      "discountPercent": 5,
+      "minOrderAmount": 0,
+      "expiryDate": "2026-12-25T14:58:01.643Z",
+      "usageLimit": 1,
+      "usedCount": 0,
+      "isActive": true,
+      "allowStacking": false,
+      "createdAt": "2026-11-25T14:58:01.643Z"
+    },
+    {
+      "id": "coup-1795618789462-148",
+      "code": "LEGACY5-RXDC",
+      "discountPercent": 5,
+      "minOrderAmount": 0,
+      "expiryDate": "2026-12-25T14:59:49.462Z",
+      "usageLimit": 1,
+      "usedCount": 0,
+      "isActive": true,
+      "allowStacking": false,
+      "createdAt": "2026-11-25T14:59:49.462Z"
+    },
+    {
+      "id": "coup-1795618828680-166",
+      "code": "LEGACY5-GKEE",
+      "discountPercent": 5,
+      "minOrderAmount": 0,
+      "expiryDate": "2026-12-25T15:00:28.680Z",
+      "usageLimit": 1,
+      "usedCount": 0,
+      "isActive": true,
+      "allowStacking": false,
+      "createdAt": "2026-11-25T15:00:28.680Z"
+    },
+    {
+      "id": "coup-1795619988112-798",
+      "code": "LEGACY5-D5LQ",
+      "discountPercent": 5,
+      "minOrderAmount": 0,
+      "expiryDate": "2026-12-25T15:19:48.112Z",
+      "usageLimit": 1,
+      "usedCount": 0,
+      "isActive": true,
+      "allowStacking": false,
+      "createdAt": "2026-11-25T15:19:48.112Z"
+    },
+    {
+      "id": "coup-1795620070744-892",
+      "code": "LEGACY5-6CU7",
+      "discountPercent": 5,
+      "minOrderAmount": 0,
+      "expiryDate": "2026-12-25T15:21:10.744Z",
+      "usageLimit": 1,
+      "usedCount": 0,
+      "isActive": true,
+      "allowStacking": false,
+      "createdAt": "2026-11-25T15:21:10.744Z"
+    },
+    {
+      "id": "coup-1796220923421-557",
+      "code": "LEGACY5-SRMA",
+      "discountPercent": 5,
+      "minOrderAmount": 0,
+      "expiryDate": "2027-01-01T14:15:23.421Z",
+      "usageLimit": 1,
+      "usedCount": 0,
+      "isActive": true,
+      "allowStacking": false,
+      "createdAt": "2026-12-02T14:15:23.421Z"
+    },
+    {
+      "id": "coup-1796221135347-447",
+      "code": "LEGACY5-VZJE",
+      "discountPercent": 5,
+      "minOrderAmount": 0,
+      "expiryDate": "2027-01-01T14:18:55.347Z",
+      "usageLimit": 1,
+      "usedCount": 0,
+      "isActive": true,
+      "allowStacking": false,
+      "createdAt": "2026-12-02T14:18:55.347Z"
+    },
+    {
+      "id": "coup-1796223125690-633",
+      "code": "LEGACY5-BK48",
+      "discountPercent": 5,
+      "minOrderAmount": 0,
+      "expiryDate": "2027-01-01T14:52:05.690Z",
+      "usageLimit": 1,
+      "usedCount": 0,
+      "isActive": true,
+      "allowStacking": false,
+      "createdAt": "2026-12-02T14:52:05.690Z"
+    }
+  ],
+  "settings": {
+    "storeName": "The Islamic Legacy",
+    "tagline": "Timeless. Meaningful. Elegant.",
+    "announcementText": "Thoughtful Islamic Essentials | Meaningful Gifts | Made with Care",
+    "announcementActive": true,
+    "welcomeOfferEnabled": true,
+    "welcomeOfferDiscountPercent": 5,
+    "welcomeOfferCouponCode": "LEGACY 5",
+    "whatsappNumber": "+92 303 0403968",
+    "whatsappPrefilledMessage": "Assalamu Alaikum! I’m interested in The Islamic Legacy products. Could you please help me with product details, pricing and ordering?",
+    "supportEmail": "care@theislamiclegacy.com",
+    "supportPhone": "+92 303 0403968",
+    "locationCity": "Lahore & Karachi, Pakistan",
+    "shippingFlatRate": 250,
+    "freeShippingThreshold": 3500
+  },
+  "orders": [],
+  "reviews": [
+    {
+      "id": "rev-1796223248310-816",
+      "customerName": "Hamza",
+      "city": "Lahore",
+      "rating": 5,
+      "comment": "\"Amazing product! The quality is great and it was delivered right on time. Highly recommended!\"",
+      "status": "pending",
+      "createdAt": "2026-12-02T14:54:08.310Z"
+    }
+  ]
+}
